@@ -1,0 +1,31 @@
+{% extends "admin/import_export/change_list_export.html" %}
+
+{% block content %}
+<div style="margin: 10px 0; padding: 15px; background: #f8f9fa; border: 1px solid #ddd; border-radius: 4px;">
+    <h3 style="margin-top: 0; margin-bottom: 10px;">
+        Остатки магазинов
+        {% if not dealer_selected %}
+            <span style="font-size: 13px; font-weight: normal; color: #666;">— выберите дилера в фильтре</span>
+        {% endif %}
+    </h3>
+    {% if dealer_selected %}
+    <div style="display: flex; gap: 30px; flex-wrap: wrap;">
+        <div style="background: #e8f5e9; padding: 10px 15px; border-radius: 4px; border-left: 4px solid #4caf50;">
+            <strong>Сегодня ({{ today|date:"d.m.Y" }}):</strong>
+            <span style="font-size: 18px; margin-left: 10px;">{{ today_total|floatformat:2 }}</span>
+        </div>
+        <div style="background: #fff3e0; padding: 10px 15px; border-radius: 4px; border-left: 4px solid #ff9800;">
+            <strong>Вчера ({{ yesterday|date:"d.m.Y" }}):</strong>
+            <span style="font-size: 18px; margin-left: 10px;">{{ yesterday_total|floatformat:2 }}</span>
+        </div>
+        {% if total_minuses %}
+        <div style="background: #ffebee; padding: 10px 15px; border-radius: 4px; border-left: 4px solid #f44336;">
+            <strong>Минусы:</strong>
+            <span style="font-size: 18px; margin-left: 10px;">{{ total_minuses|floatformat:2 }}</span>
+        </div>
+        {% endif %}
+    </div>
+    {% endif %}
+</div>
+{{ block.super }}
+{% endblock %}

@@ -1,0 +1,62 @@
+.salesperson-dashboard {
+  min-height: 100vh;
+}
+
+.salesperson-dashboard .logo {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 16px;
+  border-radius: 8px;
+}
+
+.salesperson-dashboard .logo h4 {
+  margin: 0;
+}
+
+.salesperson-dashboard .header {
+  background: white;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.salesperson-dashboard .trigger {
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.salesperson-dashboard .trigger:hover {
+  color: #1890ff;
+}
+
+.salesperson-dashboard .header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.salesperson-dashboard .content {
+  margin: 24px;
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-height: calc(100vh - 112px);
+}
+
+@media (max-width: 768px) {
+  .salesperson-dashboard .content {
+    margin: 16px;
+    padding: 16px;
+  }
+  
+  .salesperson-dashboard .header {
+    padding: 0 16px;
+  }
+}

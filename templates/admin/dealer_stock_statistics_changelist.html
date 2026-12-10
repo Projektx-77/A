@@ -1,0 +1,18 @@
+{% extends "admin/change_list.html" %}
+
+{% block content %}
+<div style="margin: 10px 0; padding: 15px; background: #f8f9fa; border: 1px solid #ddd; border-radius: 4px;">
+    <h3 style="margin-top: 0; margin-bottom: 10px;">
+        {{ statistics_title }}
+    </h3>
+    {% if dealer_selected %}
+    <div style="background: #e3f2fd; padding: 10px 15px; border-radius: 4px; border-left: 4px solid #2196f3; display: inline-block;">
+        <strong>Общая сумма остатков:</strong>
+        <span style="font-size: 18px; margin-left: 10px;">{{ stock_total|floatformat:2 }}</span>
+    </div>
+    {% else %}
+    <div style="color: #666; font-size: 13px;">Выберите дилера в фильтре для отображения статистики</div>
+    {% endif %}
+</div>
+{{ block.super }}
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "admin/dealer_daily_statistics_changelist.html" %}
+
+{% block object-tools-items %}
+    <li>
+        <a href="{% url 'admin:vehicledelivery_import_filtered' %}" class="addlink">Импорт с фильтром</a>
+    </li>
+    {{ block.super }}
+{% endblock %}

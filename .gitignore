@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Django
+*.sqlite3
+db.sqlite3
+db_node.sqlite3
+staticfiles/
+media/
+node_config.json
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Flutter
+flutter_frontend/.dart_tool/
+flutter_frontend/build/
+flutter_frontend/.flutter-plugins
+flutter_frontend/.flutter-plugins-dependencies
+flutter_frontend/android/.gradle/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+nul
